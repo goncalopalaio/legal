@@ -1,0 +1,55 @@
+:root {
+  --accent: #5865c9;
+  color-scheme: light dark;
+  font: 112.5%/1.65 system-ui, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --accent: #aab4ff;
+  }
+}
+
+body {
+  max-width: 65ch;
+  margin: auto;
+  padding: clamp(1rem, 5vw, 4rem);
+  overflow-wrap: anywhere;
+}
+
+h1, h2 {
+  font-family: ui-rounded, system-ui, sans-serif;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+h1 {
+  color: var(--accent);
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+}
+
+h2 {
+  margin: 2em 0 0.5em;
+  font-size: 1.35rem;
+}
+
+header {
+  border-inline-start: 0.25rem solid var(--accent);
+  padding-inline-start: 1rem;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.18em;
+}
+
+a:focus-visible {
+  outline: 0.15rem solid currentColor;
+  outline-offset: 0.2rem;
+}
+
+footer {
+  margin-top: 3rem;
+  border-top: 1px solid currentColor;
+  padding-block: 1.25rem;
+}
